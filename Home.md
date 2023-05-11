@@ -2,7 +2,12 @@ Welcome to the __autobabytermux ~~wiki~~ changelog__!
 
 Just a changelog for now...
 
+### [__May 11 23__](https://github.com/rocket-pig/autobabytermux/commit/aa4bddac8fb90ceb585010e999452ba28acb5529) :
 
+* Memories search now displays top 3 results and has Agent select from them.
+* Post-finish memory saving now asks user confirmation to save, defaulting to No after 5 seconds.
+* [```edit-memories.sh```](https://github.com/rocket-pig/autobabytermux/blob/main/edit-memories.sh) also uploaded, a menu-driven memories.json selective edit/deletion tool. (written 100% by GPT in one pass!)
+ 
 ### __May 10 23__:
 
 * Enable termux-api 'help helper': termux-api cmds have their help @ '-help' OR '--help' OR '-h' OR sometimes no hook at all. Sometimes the help is @ stdout.. OR stderr. Sometimes the command hangs for 15 seconds first.  I finally wrote a long convoluted and tiresome script to aggregate them all into a json file.  Turning this on means you want REPL calls to '-h' to return text from the json instead of watching the Agent bomb out for eleventy tries.
