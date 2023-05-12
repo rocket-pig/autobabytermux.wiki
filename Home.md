@@ -2,11 +2,14 @@ Welcome to the __autobabytermux ~~wiki~~ changelog__!
 
 Just a changelog for now...
 
+### __May 12 23__ : 
+* ```edit-memories.sh``` given up on. Completed replacement @ [```edit-memories.js```](https://github.com/rocket-pig/autobabytermux/blob/main/edit-memories.js). Changed 
+
 ### [__May 11 23__](https://github.com/rocket-pig/autobabytermux/commit/aa4bddac8fb90ceb585010e999452ba28acb5529) :
 
 * Memories search now displays top 3 results and has Agent select from them.
 * Post-finish memory saving now asks user confirmation to save, defaulting to No after 5 seconds.
-* [```edit-memories.sh```](https://github.com/rocket-pig/autobabytermux/blob/main/edit-memories.sh) also uploaded, a menu-driven memories.json selective edit/deletion tool. (written 100% by GPT in one pass!)
+* ```edit-memories.sh``` also uploaded, a menu-driven memories.json selective edit/deletion tool. _(which turned out to be good-looking but otherwise worthless code from GPT)_
  
 ### __May 10 23__:
 
