@@ -3,7 +3,7 @@ Welcome to the __autobabytermux ~~wiki~~ changelog__!
 Just a changelog for now...
 
 ### __May 12 23__ : 
-* ```edit-memories.sh``` given up on. Completed replacement @ [```edit-memories.js```](https://github.com/rocket-pig/autobabytermux/blob/main/edit-memories.js). Changed 
+* ```edit-memories.sh``` given up on. Completed replacement @ [```edit-memories.js```](https://github.com/rocket-pig/autobabytermux/blob/main/edit-memories.js).  
 
 ### [__May 11 23__](https://github.com/rocket-pig/autobabytermux/commit/aa4bddac8fb90ceb585010e999452ba28acb5529) :
 
