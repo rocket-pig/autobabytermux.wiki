@@ -48,5 +48,6 @@ _(Note these are both written in a way they can be toggled off - Idk why youd wa
 * It can now be run with a question (in quotes) as the first arg on command line.
 * More settings at the top of the file as well for controlling output verbosity, API request limits etc.
 
-### __May 3 2023__: 'fakefs' wrapper allows AA to have a persistent single-dir 'filesystem' that's saved to fakefs.txt and restored each time.  The sandbox otherwise prevents filesystem writes *even to the sandbox* (using normal methods.) So you can let it do it's thing without worrying about it trashing your drive, AND be able to run commands that save/restore states/data.
+### __May 3 2023__ : 
+* 'fakefs' wrapper allows AA to have a persistent single-dir 'filesystem' that's saved to fakefs.txt and restored each time.  The sandbox otherwise prevents filesystem writes *even to the sandbox* (using normal methods.) So you can let it do it's thing without worrying about it trashing your drive, AND be able to run commands that save/restore states/data.
 
